@@ -18,5 +18,6 @@
 - Eclipse -> Window -> Preferences -> Plugi-in Development -> Target Platform -> Select /idempiere/org.idempiere.targetplatform/idempiere.target -> Set As Active Target Platform
 
 ## Development Plugin
+[[ Table ]]
 [[ Model ]]
 
