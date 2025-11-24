@@ -1,6 +1,6 @@
 ## Requirement
-* JDK 17 >
-* Maven 3.9 >
+* JDK  >= 17
+* Maven >= 3.9
 * Eclipse latest
 * PostgreSQL >= 13
 
