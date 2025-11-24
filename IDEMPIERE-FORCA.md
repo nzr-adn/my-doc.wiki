@@ -3,6 +3,7 @@
 * Maven >= 3.9
 * Eclipse latest
 * PostgreSQL >= 13
+* DBEaver / PGAdmin ( Untuk Database Editor )
 
 ## Source
 - Core Source : https://bitbucket.org/forca/idempiere-forca/
@@ -15,4 +16,7 @@
 
 ## Set Target Platform
 - Eclipse -> Window -> Preferences -> Plugi-in Development -> Target Platform -> Select /idempiere/org.idempiere.targetplatform/idempiere.target -> Set As Active Target Platform
+
+## Development Plugin
+[[ Model ]]
 
