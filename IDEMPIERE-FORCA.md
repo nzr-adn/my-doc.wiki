@@ -1,0 +1,18 @@
+## Requirement
+* JDK 17 >
+* Maven 3.9 >
+* Eclipse latest
+* PostgreSQL >= 13
+
+## Source
+- Core Source : https://bitbucket.org/forca/idempiere-forca/
+- Plugin Source : https://bitbucket.org/forca/plugins-erp
+
+## Import Project
+- Masuk folder core source, jalankan perintah di command prompt
+`mvn verify -DskipTests`
+- Buka Eclipse -> Import -> Existing Projects into Workspace -> Select folder /idempiere/org.idempiere.parent -> Import semua project
+
+## Set Target Platform
+- Eclipse -> Window -> Preferences -> Plugi-in Development -> Target Platform -> Select /idempiere/org.idempiere.targetplatform/idempiere.target -> Set As Active Target Platform
+
