@@ -9,9 +9,9 @@
 - Core Source : https://bitbucket.org/forca/idempiere-forca/
 - Plugin Source : https://bitbucket.org/forca/plugins-erp
 **Branch**
-Prod : release-12-port-prod
-Dev : release-12-port-dev-XXXX (Local Branch)
-QA/Testing : release-12-port
+* Prod : release-12-port-prod
+* Dev : release-12-port-dev-XXXX (Local Branch)
+* QA/Testing : release-12-port
 
 ## 📝 Import Project
 - Masuk folder core source, jalankan perintah di command prompt
